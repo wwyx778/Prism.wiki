@@ -25,7 +25,7 @@
 > Mirror 内部做了一层 GitHub API token 的字符转换，解决不小心把 token 上传到 GitHub 后被删的问题
 
 1. 获取你的主域名 `hostname`，例如 `https://mirror.am0200.com` 的主域名为 `mirror.am0200.com`
-2. 打开 [Mirror](https://mirror.am0200.com/) 网站，并打开 `开发者工具` 界面
+2. 打开 [Jehu's Blog](https://wwyx778.github.io/) 网站，并打开 `开发者工具` 界面
 3. 在开发者工具的 `console` tab 页面，输入 js 代码 `window.encrypt('你的token', '你的主域名')`
 
 ![example](https://user-images.githubusercontent.com/2193211/54478294-7689cc00-484b-11e9-9f45-8157cf92d180.png)
